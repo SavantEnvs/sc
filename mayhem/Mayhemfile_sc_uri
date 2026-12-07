@@ -1,0 +1,11 @@
+project: savantenvs/sc
+target: sc_uri
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sc_uri/testsuite
+
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_uri
+    libfuzzer: true
+    timeout: 5

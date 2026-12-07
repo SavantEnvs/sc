@@ -1,0 +1,35 @@
+ini 2 [sec] key=value
+ini 4 [sec] k2=v w
+ini 6 [s2] x=1
+ini rc=0
+ini bad rc=1
+uri 0 s=http ui=user:pass h=example.com p=8042 path=/over/there q=name=ferret f=nose
+uri 1 s=https ui= h=[2001:db8::7] p=443 path=/c=GB q=objectClass?one f=
+uri 2 NULL
+uri 3 NULL
+str trim 'hello world hello' len=17
+str replace 'bye world bye'
+str empty-pattern 'bye world bye'
+str substring 'world'
+tok 'a'
+tok 'b'
+tok ''
+tok 'c'
+str after tokens 'a,b;;c'
+buf 42 4660 'hello' valid=1
+buf overread valid=0
+size 10mb -> 10485760
+size 123 kb -> -1
+size 1024 -> 1024
+size 5gb -> 5368709120
+size 12xb -> -1
+size abc -> -1
+bytes 1.50 KB
+bytes 1000 B
+pow2 1024 1
+opt 0 ? (null)
+opt 1 k v
+opt 2 k value
+opt 3 h 
+opt 4 m 
+opt 5 ? (null)
